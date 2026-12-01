@@ -36,8 +36,8 @@ APP_DIR="$(basename "${REPO_URL}" .git)"
 export APP_DIR                           # so serve/link inherit the right folder
 
 DB_CONNECTION=mysql
-DB_HOST=mysql-onpc-onpc.g.aivencloud.com
-DB_PORT=15850
+DB_HOST=mysql-onpctn.b.aivencloud.com
+DB_PORT=20626
 DB_DATABASE=defaultdb
 DB_USERNAME=avnadmin
 DB_PASSWORD="${DB_PASSWORD:-}"        # Codespace secret: DB_PASSWORD
